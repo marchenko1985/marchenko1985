@@ -1,10 +1,10 @@
 {
   "stats": {
     "contributionsCollection": {
-      "totalCommitContributions": 225,
-      "restrictedContributionsCount": 6305,
+      "totalCommitContributions": 228,
+      "restrictedContributionsCount": 6622,
       "contributionCalendar": {
-        "totalContributions": 6539
+        "totalContributions": 6859
       }
     },
     "repositoriesContributedTo": {
@@ -77,7 +77,7 @@
           "stargazerCount": 2
         },
         {
-          "stargazerCount": 1
+          "stargazerCount": 2
         },
         {
           "stargazerCount": 1
@@ -509,6 +509,17 @@
             "edges": [
               {
                 "node": {
+                  "name": "Swift"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "languages": {
+            "edges": [
+              {
+                "node": {
                   "name": "Java"
                 }
               },
@@ -587,17 +598,6 @@
         {
           "languages": {
             "edges": []
-          }
-        },
-        {
-          "languages": {
-            "edges": [
-              {
-                "node": {
-                  "name": "Swift"
-                }
-              }
-            ]
           }
         },
         {
