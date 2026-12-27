@@ -1,17 +1,17 @@
 {
   "stats": {
     "contributionsCollection": {
-      "totalCommitContributions": 228,
-      "restrictedContributionsCount": 7486,
+      "totalCommitContributions": 215,
+      "restrictedContributionsCount": 9048,
       "contributionCalendar": {
-        "totalContributions": 7723
+        "totalContributions": 9273
       }
     },
     "repositoriesContributedTo": {
       "totalCount": 3
     },
     "pullRequests": {
-      "totalCount": 126
+      "totalCount": 127
     },
     "issues": {
       "totalCount": 134
@@ -1047,12 +1047,12 @@
               },
               {
                 "node": {
-                  "name": "CSS"
+                  "name": "HTML"
                 }
               },
               {
                 "node": {
-                  "name": "HTML"
+                  "name": "CSS"
                 }
               }
             ]
@@ -1748,12 +1748,47 @@
               },
               {
                 "node": {
-                  "name": "JavaScript"
+                  "name": "C#"
+                }
+              },
+              {
+                "node": {
+                  "name": "PLpgSQL"
                 }
               },
               {
                 "node": {
                   "name": "PowerShell"
+                }
+              },
+              {
+                "node": {
+                  "name": "Python"
+                }
+              },
+              {
+                "node": {
+                  "name": "Go"
+                }
+              },
+              {
+                "node": {
+                  "name": "TypeScript"
+                }
+              },
+              {
+                "node": {
+                  "name": "Swift"
+                }
+              },
+              {
+                "node": {
+                  "name": "Java"
+                }
+              },
+              {
+                "node": {
+                  "name": "Ruby"
                 }
               }
             ]
